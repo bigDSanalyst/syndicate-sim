@@ -1,0 +1,38 @@
+---
+aliases: ["Multi-circuit learning of a differentiable noise model and its identifiability from Fisher information"]
+tags: [literature/arxiv, status/triage]
+arxiv_id: "2612.06305"
+url: "http://arxiv.org/abs/2612.06305v1"
+published: "2026-12-03T18:59:02Z"
+ingested: "2026-12-04T14:17:08Z"
+authors:
+  - "Ryo Sakai"
+  - "Yu Yamashiro"
+---
+
+# Multi-circuit learning of a differentiable noise model and its identifiability from Fisher information
+
+## Abstract
+
+> We present a method for learning a generic, device-wide Markovian noise model end-to-end from
+> the counts of many structurally different circuits at once, since the output of a single circuit
+> leaves such a model underdetermined. Every channel, attached to a qubit or a coupler, is a
+> completely positive and trace-preserving map of a prescribed Kraus rank, and the circuits are
+> simulated by a differentiable matrix product density operator. On Google's Quantum Virtual
+> Machine, whose true noise is known, the model trained on many circuits of 10 qubits predicts
+> held-out counts better than every single-circuit model in every comparison, and its mean total-
+> variation distance to the true distributions is 7--16 times smaller than theirs. The Fisher
+> information shows which circuit families identifiability requires. With families designed from
+> this analysis, the data determine every direction of the model but one, apart from redundancies
+> that change no prediction. A control model trained on circuits whose outputs factorize into one-
+> and two-qubit patches leaves the coherent errors of the $CZ$ gates almost undetermined and
+> predicts wide entangling circuits worse, whereas the full training set, with shallow circuits
+> that entangle all qubits, determines these errors. At 16 qubits, the multi-circuit model again
+> wins every comparison with the single-circuit models and recovers the coherent errors of the
+> $CZ$ gates 4--9 times more accurately than they do, but it underestimates readout errors and
+> idle relaxation.
+
+---
+## Reading Notes
+*Annotations below. Update the status tag as you triage; the arxiv_id frontmatter must survive edits - it is the dedup key.*
+
