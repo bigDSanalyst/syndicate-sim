@@ -1,0 +1,35 @@
+---
+aliases: ["Efficient Classical Simulation of Quantum Kernels Based on Instantaneous Quantum Polynomial Embeddings"]
+tags: [literature/arxiv, status/triage]
+arxiv_id: "2612.25597"
+url: "http://arxiv.org/abs/2612.25597v1"
+published: "2026-12-15T23:05:38Z"
+ingested: "2026-12-17T12:18:46Z"
+authors:
+  - "Sebastian Egginger"
+  - "Alexander Mandl"
+  - "Richard Kueng"
+  - "Johannes Kofler"
+---
+
+# Efficient Classical Simulation of Quantum Kernels Based on Instantaneous Quantum Polynomial Embeddings
+
+## Abstract
+
+> Instantaneous Quantum Polynomial (IQP) circuits are a prominent family of quantum circuits which
+> are conjectured to be hard to simulate classically. As such, they form essential building blocks
+> in the quest for quantum advantage. In quantum machine learning, IQP embeddings are widely used
+> to encode classical data into $n$-qubit circuits and quantum states. In this work, we exploit
+> the specific product form present in parametrized IQP embeddings, which makes them more
+> structured than general IQP circuits. For quantum kernel methods based on these embeddings, we
+> derive a provably efficient classical simulation protocol via Fourier-based Linear Combination
+> of Unitaries. We subsequently use importance sampling to further improve resource requirements
+> and complement these theoretical results with empirical evaluations of IQP kernel functions for
+> up to 300 qubits. While our findings do put into question the widespread use of structured IQP
+> embeddings (in their current form) in quantum machine learning, they do not threaten the
+> classical hardness of general IQP circuits.
+
+---
+## Reading Notes
+*Annotations below. Update the status tag as you triage; the arxiv_id frontmatter must survive edits - it is the dedup key.*
+
