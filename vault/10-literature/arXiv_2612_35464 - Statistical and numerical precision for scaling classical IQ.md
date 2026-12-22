@@ -1,0 +1,40 @@
+---
+aliases: ["Statistical and numerical precision for scaling classical IQP training on GPUs"]
+tags: [literature/arxiv, status/triage]
+arxiv_id: "2612.35464"
+url: "http://arxiv.org/abs/2612.35464v1"
+published: "2026-12-21T18:47:43Z"
+ingested: "2026-12-22T13:26:10Z"
+authors:
+  - "Oriol Balló-Gimbernat"
+  - "Marcelo Sánchez"
+  - "Fernando Vilariño"
+---
+
+# Statistical and numerical precision for scaling classical IQP training on GPUs
+
+## Abstract
+
+> Instantaneous quantum polynomial-time (IQP) circuits can be trained classically with the maximum
+> mean discrepancy (MMD), even when sampling from them is conjectured to be hard. Each training
+> step estimates the loss from two Monte Carlo averages, drawing reference samples for circuit
+> expectations and observables for the kernel, while floating-point precision governs rounding
+> error. In practice, however, counts are chosen heuristically and arithmetic is kept at full
+> precision. Here we derive data-driven sampling counts and relate the required numerical
+> precision to the loss attainable with finite data. Drawing as many reference samples as training
+> points matches the worst-case standard error of the targets, while the effective dimensionality
+> of the data under the kernel sets how many observables are needed. Most published IQP models we
+> study use fewer reference samples and more observables than these scales prescribe. For the
+> arithmetic, we show that training can use the low-precision tensor cores of modern graphics
+> processing units (GPUs). Combining 16-bit (fp16) forward and 4-bit (NVFP4) backward inputs
+> raises final $\mathrm{MMD}^2$ by a median of at most 2.6% relative to fp32 across our
+> benchmarks, while accelerating 1024-qubit training steps by $3.3\times$ to $4.5\times$ on NVIDIA
+> Blackwell GPUs. Because the observable count applies to any sampled-observable MMD objective and
+> mixed precision transfers to other classically trainable models, such as spectral Born machines,
+> these results make large-scale classical training of quantum generative models practical on
+> existing GPUs.
+
+---
+## Reading Notes
+*Annotations below. Update the status tag as you triage; the arxiv_id frontmatter must survive edits - it is the dedup key.*
+
