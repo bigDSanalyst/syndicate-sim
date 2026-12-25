@@ -1,0 +1,45 @@
+---
+aliases: ["Quantum-Enhanced Machine-Learned Force Fields: A Hybrid End-to-End Workflow for Precursor Design in Semiconductor Atomic Layer Deposition"]
+tags: [literature/arxiv, status/triage]
+arxiv_id: "2612.40116"
+url: "http://arxiv.org/abs/2612.40116v1"
+published: "2026-12-24T00:38:16Z"
+ingested: "2026-12-25T13:00:03Z"
+authors:
+  - "Justin Provazza"
+  - "Peder Lyngby"
+  - "Alireza Marefat Khah"
+  - "Christoffer Egeberg"
+  - "Alexis Hocken"
+  - "Joshua Goings"
+  - "Luning Zhao"
+  - "Martin Roetteler"
+  - "Søren Smidstrup"
+  - "Chi Chen"
+---
+
+# Quantum-Enhanced Machine-Learned Force Fields: A Hybrid End-to-End Workflow for Precursor Design in Semiconductor Atomic Layer Deposition
+
+## Abstract
+
+> Machine-learned force fields enable atomistic simulation at scale but inherit accuracy
+> limitations from their training data. Quantum simulation can contribute high accuracy labels for
+> challenging electronic structure cases. However, QPU throughput may limit its ability to cover
+> the configuration space required for reactive molecular simulation. Here, we triage
+> configurations for targeted reference calculations and use a multifidelity machine learning
+> framework to combine sparse high fidelity energies, including QC-AFQMC energies obtained with
+> trial states prepared on a QPU, with dense DFT energies and forces. We integrate the
+> multifidelity model with QuantumATK to allow high-throughput exploration of reaction networks
+> based on molecular dynamics simulations. As a case in point, we explore methyl and hydrogen
+> transfer steps in a trimethylaluminum (TMA)-ozone reaction network that is relevant to alumina
+> atomic layer deposition. Relative to a model trained on DFT data, the hybrid multifidelity model
+> lowers the methyl transfer barrier by 1.49 kcal/mol and raises the hydrogen transfer barrier by
+> 7.23 kcal/mol at a finite temperature of 500 K. By integrating QPU reference generation with GPU
+> computing for model training and atomistic simulation, the workflow connects sparse quantum
+> simulation data to predictions that require tens of billions of energy and force evaluations for
+> the explored reaction steps.
+
+---
+## Reading Notes
+*Annotations below. Update the status tag as you triage; the arxiv_id frontmatter must survive edits - it is the dedup key.*
+
